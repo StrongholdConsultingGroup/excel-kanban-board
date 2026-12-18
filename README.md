@@ -1,5 +1,7 @@
 # Excel-based Kanban Board
 
+**Current version:** 1.1 (2026-12-17). Each file shows its version, release date and what changed on the ReadMe tab (VERSION section).
+
 See every task at a glance, right inside Excel. Cards sit in lanes you name yourself, with a coloured bar showing what is overdue or due soon. Click a card to update it, add new ones in seconds, and filter by owner or workstream for stand-ups. Works for project tasks, decisions, software work or anything that moves through stages.
 
 A free tool from **[Stronghold Consulting Group](https://strongholdconsulting.group/)**. No macros, licensed under CC BY 4.0.
@@ -46,3 +48,5 @@ Licensed under [Creative Commons Attribution 4.0 International (CC BY 4.0)](http
 |---|---|---|
 | 1.0 | December 2026 | First release. |
 | update | December 2026 | Entry cells are now pale green, with a Settings choice (pale green, pale blue, white or pale yellow). |
+
+| 1.1 | 2026-12-17 | Entry cells are pale green, with a Settings choice (pale green, pale blue, white or pale yellow). New VERSION section on the ReadMe. |
